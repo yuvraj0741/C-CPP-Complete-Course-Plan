@@ -1,0 +1,15 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE and editor settings
+.vscode/
+
+# Python cache
+__pycache__/
+
+# OS metadata
+.DS_Store
+Thumbs.db
