@@ -9,7 +9,7 @@ A structured **B.E. CSE (1st Semester)** C & C++ programming repository organizi
 - **Program:** B.E. CSE (1st Semester)
 - **University:** Chitkara University, Punjab
 
-> **Note on Original Workspace Audit:** `E:\CC++` contained 30 files (`29` non-empty `.c` files, `1` empty 0-byte `QUESTIONS.c` skipped, and `0` `.cpp` files). All `29` non-empty original `.c` files are preserved and organized below (with minor syntax fixes applied to `POINTERS.c`, `QUES_5.c`, and `TYPECASTING.c`), and `34` missing core C & starter C++ programs (`31` `.c` + `3` `.cpp`) were added to complete the syllabus.
+> **Note on Original Workspace Audit:** `E:\CC++` contained 30 files (`29` non-empty `.c` files, `1` empty 0-byte `QUESTIONS.c` skipped, and `0` `.cpp` files). All `29` non-empty original `.c` files are preserved and organized below (with minor syntax fixes applied to `POINTERS.c`, `QUES_5.c`, and `TYPECASTING.c`), and `22` missing core C programs were added across Units 01–07 (`51` total C source files).
 
 ---
 
@@ -101,33 +101,6 @@ A structured **B.E. CSE (1st Semester)** C & C++ programming repository organizi
 | 03 | Passing Pointers to Functions (Min & Max via Out-Params) | [`03_pointers_with_functions.c`](07-Pointers-and-Dynamic-Memory/03_pointers_with_functions.c) | `[Added Concept]` | Added Missing Concept |
 | 04 | Dynamic Memory Allocation (`malloc`, `calloc`, `realloc`, `free`) | [`04_dynamic_memory_malloc_calloc_realloc_free.c`](07-Pointers-and-Dynamic-Memory/04_dynamic_memory_malloc_calloc_realloc_free.c) | `[Added Concept]` | Added Missing Concept |
 
-### Unit 08 — Structures, Unions & Enums (`08-Structures-Unions-Enums/`)
-
-| # | Concept | File | Original Source / Origin | Status |
-| :---: | :--- | :--- | :--- | :--- |
-| 01 | Structures & Array of Structures (`struct Student`) | [`01_structures_and_array_of_structs.c`](08-Structures-Unions-Enums/01_structures_and_array_of_structs.c) | `[Added Concept]` | Added Missing Concept |
-| 02 | Nested Structures & Passing Structs to Functions | [`02_nested_structures_and_functions.c`](08-Structures-Unions-Enums/02_nested_structures_and_functions.c) | `[Added Concept]` | Added Missing Concept |
-| 03 | `union` vs `struct` Memory Sharing Demonstration | [`03_union_vs_struct_memory_demo.c`](08-Structures-Unions-Enums/03_union_vs_struct_memory_demo.c) | `[Added Concept]` | Added Missing Concept |
-| 04 | Enumerations (`enum`) State Machine | [`04_enum_traffic_light_states.c`](08-Structures-Unions-Enums/04_enum_traffic_light_states.c) | `[Added Concept]` | Added Missing Concept |
-
-### Unit 09 — File Handling & Preprocessor (`09-File-Handling-and-Preprocessor/`)
-
-| # | Concept | File | Original Source / Origin | Status |
-| :---: | :--- | :--- | :--- | :--- |
-| 01 | File Write & Read (`fopen`, `fprintf`, `fgets`, `fclose`) | [`01_file_write_and_read_fopen.c`](09-File-Handling-and-Preprocessor/01_file_write_and_read_fopen.c) | `[Added Concept]` | Added Missing Concept |
-| 02 | File Append Mode & Character/Word/Line Counter | [`02_file_append_and_count_chars_lines.c`](09-File-Handling-and-Preprocessor/02_file_append_and_count_chars_lines.c) | `[Added Concept]` | Added Missing Concept |
-| 03 | File Copy Utility (`fgetc` / `fputc`) | [`03_file_copy_utility.c`](09-File-Handling-and-Preprocessor/03_file_copy_utility.c) | `[Added Concept]` | Added Missing Concept |
-| 04 | Command-Line Arguments (`argc` & `argv`) | [`04_command_line_arguments_argc_argv.c`](09-File-Handling-and-Preprocessor/04_command_line_arguments_argc_argv.c) | `[Added Concept]` | Added Missing Concept |
-| 05 | Preprocessor Macros & Conditional Compilation (`#define`, `#ifdef`) | [`05_preprocessor_macros_and_conditional_compilation.c`](09-File-Handling-and-Preprocessor/05_preprocessor_macros_and_conditional_compilation.c) | `[Added Concept]` | Added Missing Concept |
-
-### Unit 10 — C++ Fundamentals (`10-CPP-Fundamentals/`)
-
-| # | Concept | File | Original Source / Origin | Status |
-| :---: | :--- | :--- | :--- | :--- |
-| 01 | C++ Basic I/O (`cin`, `cout`), `std::string` & Namespaces | [`01_cpp_basic_io_and_namespaces.cpp`](10-CPP-Fundamentals/01_cpp_basic_io_and_namespaces.cpp) | `[Added Concept]` | Added Missing Concept |
-| 02 | Classes, Objects, Constructors & Encapsulation | [`02_cpp_classes_objects_constructors.cpp`](10-CPP-Fundamentals/02_cpp_classes_objects_constructors.cpp) | `[Added Concept]` | Added Missing Concept |
-| 03 | STL `std::vector` & `std::sort` | [`03_cpp_stl_vector_and_sort.cpp`](10-CPP-Fundamentals/03_cpp_stl_vector_and_sort.cpp) | `[Added Concept]` | Added Missing Concept |
-
 ---
 
 ## Compilation Guide
@@ -138,7 +111,4 @@ gcc 01-Basics-IO-Operators/01_basic_input_output.c -o program
 
 # Compile C program using <math.h>
 gcc 01-Basics-IO-Operators/12_compound_interest_math_h.c -o compound_interest -lm
-
-# Compile any C++ program
-g++ -std=c++17 10-CPP-Fundamentals/03_cpp_stl_vector_and_sort.cpp -o stl_demo
 ```
